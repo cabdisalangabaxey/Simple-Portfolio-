@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A collection of 100% FREE professional portfolio website templates. Beautiful, responsive, and ready to use for developers, designers, and creatives." />
+    <meta property="og:title" content="GabaxeyEdTech" />
+    <meta
+      property="og:description"
+      content="100% FREE Professional Portfolio Templates - No dependencies, mobile responsive, SEO friendly" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://i.postimg.cc/85rXg2LD/oss-ph-og.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image:alt" content="OSSPH Freefolio" />
+    <meta name="twitter:title" content="OSSPH Freefolio" />
+    <meta
+      name="twitter:description"
+      content="100% FREE Professional Portfolio Templates" />
+    <title>GabaxeyEdTech</title>
+    <link rel="shortcut icon" href="./clean/img/logo1.png" type="image/x-icon" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  </head>
+
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            'ossph-blue': '#1B2954',
+            'ossph-dark': '#152042',
+            'ossph-light': '#1B2954',
+            'ossph-pale': '#e6f2f9'
+          },
+          animation: {
+            'gradient': 'gradient 8s ease infinite',
+            'float': 'float 6s ease-in-out infinite'
+          },
+          keyframes: {
+            gradient: {
+              '0%, 100%': {
+                'background-size': '200% 200%',
+                'background-position': 'left center'
+              },
+              '50%': {
+                'background-size': '200% 200%',
+                'background-position': 'right center'
+              }
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-10px)' }
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    .gradient-bg {
+      background: linear-gradient(135deg, #FFC857 0%, #1B2954 50%, #FFC857 100%);
+      background-size: 200% 200%;
+      animation: gradient 10s ease infinite;
+    }
+
+    .ossph-gradient {
+      background: linear-gradient(135deg, #1B2954, #FFC857);
+    }
+
+    .template-card {
+      transition: all 0.3s ease;
+    }
+
+    .template-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0, 96, 160, 0.15);
+    }
+
+    /* Dark mode logo fix */
+    .dark .logo-invert {
+      filter: none;
+    }
+
+    .logo-invert {
+      filter: brightness(0) saturate(100%) invert(32%) sepia(98%) saturate(938%) hue-rotate(166deg) brightness(95%) contrast(101%);
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #f1f1f1;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #1B2954;
+      border-radius: 5px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #1B2954;
+    }
+
+    .dark ::-webkit-scrollbar-track {
+      background: #FFC857;
+    }
+
+    .dark ::-webkit-scrollbar-thumb {
+      background: #1B2954;
+    }
+    
+  </style>
+
+  <body class="bg-gray-50 dark:bg-gray-900 text-gray-800 dark:text-gray-200">
+    <!-- Header -->
+    <header class="bg-white dark:bg-gray-900 shadow-lg border-b-2 border-ossph-blue/20 dark:border-ossph-light/20">
+      <div class="container mx-auto px-6 py-4">
+        <nav class="flex flex-wrap items-center justify-between">
+          <div class="flex items-center space-x-6">
+            <a href="index.html" target="#">
+              <img class="h-10" src="./images/logo1.png" alt="GabaxeyEdTech Logo"  />
+            </a>
+            <div class="h-6 w-px bg-ossph-blue/30 dark:bg-ossph-light/30"></div>
+            <div>
+              <h1 class="text-2xl lg:text-3xl font-bold text-ossph-blue dark:text-ossph-light">
+                GabaxeyEdTech
+              </h1>
+              <p class="text-xs text-gray-600 dark:text-gray-400">Cabdisalaan Gabaxey</p>
+            </div>
+          </div>
+
+          <div class="flex items-center space-x-4">
+            <a href="https://github.com/cabdisalangabaxey"
+               target="_blank"
+               class="flex items-center space-x-2 px-4 py-2 bg-ossph-blue hover:bg-ossph-dark text-white rounded-lg transition shadow-md hover:shadow-lg">
+              <i class="fab fa-github text-lg"></i>
+              <span class="hidden sm:block text-sm font-medium">My Github </span>
+            </a>
+            <button id="theme-toggle"
+                    class="p-2 bg-ossph-pale dark:bg-gray-800 rounded-lg hover:bg-ossph-blue/20 dark:hover:bg-ossph-light/20 transition">
+              <i class="fas fa-moon text-ossph-blue dark:text-ossph-light text-lg" id="theme-icon"></i>
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-ossph-pale via-white to-blue-50 dark:from-gray-800 dark:to-gray-900 py-20 relative overflow-hidden">
+      <!-- Decorative elements -->
+      <div class="absolute top-0 right-0 w-96 h-96 bg-ossph-blue/5 rounded-full blur-3xl"></div>
+      <div class="absolute bottom-0 left-0 w-96 h-96 bg-ossph-light/5 rounded-full blur-3xl"></div>
+
+      <div class="container mx-auto px-6 text-center relative z-10">
+        <div class="inline-block mb-4 px-4 py-1 bg-ossph-blue/10 dark:bg-ossph-light/20 rounded-full">
+          <span class="text-ossph-blue dark:text-ossph-light font-semibold text-sm">Creative Designer & Full-Stack Developer</span>
+        </div>
+        <h4 class="text-4xl lg:text-6xl font-bold mb-6 text-gray-900 dark:text-white">
+          Hi, I’m Cabdisalan Maxamed Cabdulle
+          <span class="block text-3xl lg:text-5xl mt-2 bg-gradient-to-r from-ossph-blue to-ossph-light bg-clip-text text-transparent">
+           Eng Gabaxey
+          </span>
+        </h4>
+        <p class="text-xl text-gray-600 dark:text-gray-400 mb-10 max-w-2xl mx-auto">
+          I’m Cabdisalan Gabaxey, a creative professional with a strong foundation in graphic design and a growing focus on video editing and motion graphics.
+          I also work as a full-stack web developer with hands-on experience in web application development and database administration.
+          My goal is to create visually engaging, functional, and scalable digital solutions.
+        </p>
+
+        <div class="flex flex-wrap justify-center gap-3 mb-12">
+          <div class="bg-white dark:bg-gray-800 px-5 py-3 rounded-full shadow-lg flex items-center space-x-2 border border-ossph-blue/20">
+            <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center">
+              <i class="fas fa-check text-green-600 text-sm"></i>
+            </div>
+            <span class="font-medium">Professional Quality</span>
+          </div>
+          <div class="bg-white dark:bg-gray-800 px-5 py-3 rounded-full shadow-lg flex items-center space-x-2 border border-ossph-blue/20">
+            <div class="w-8 h-8 bg-ossph-pale rounded-full flex items-center justify-center">
+              <i class="fas fa-mobile-alt text-ossph-blue text-sm"></i>
+            </div>
+            <span class="font-medium">Responsive Design</span>
+          </div>
+          <div class="bg-white dark:bg-gray-800 px-5 py-3 rounded-full shadow-lg flex items-center space-x-2 border border-ossph-blue/20">
+            <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center">
+              <i class="fas fa-rocket text-purple-600 text-sm"></i>
+            </div>
+            <span class="font-medium">Optimized Performance</span>
+          </div>
+          <div class="bg-white dark:bg-gray-800 px-5 py-3 rounded-full shadow-lg flex items-center space-x-2 border border-ossph-blue/20">
+            <div class="w-8 h-8 bg-orange-100 rounded-full flex items-center justify-center">
+              <i class="fas fa-code text-orange-600 text-sm"></i>
+            </div>
+            <span class="font-medium">Easy to Customize</span>
+          </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Templates Gallery -->
+    <main class="py-12 bg-gray-50 dark:bg-gray-900">
+      <div class="container mx-auto px-6">
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="templatesGrid">
+          <!-- Vehicle Template -->
+          <div class="template-card group" data-category="dark minimal" data-aos="fade-up">
+            <a href="https://github.com/cabdisalangabaxey/asp-vehicle-system" target="github" class="block">
+              <div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all">
+                <div class="relative overflow-hidden">
+                  <img src="./images/vehicle_image.png" alt="Vehicle Template"
+                       class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300" />
+                  <div class="absolute top-4 right-4 bg-ossph-blue text-white px-3 py-1 rounded-full text-sm font-semibold">
+                    Terminal Style
+                  </div>
+                </div>
+                <div class="p-6">
+                  <h3 class="text-xl font-bold mb-2">Vehicle Management System</h3>
+                  <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">
+                    A web-based system for managing vehicle registration, owners, and related records.             
+                  </p>
+                  <div class="flex items-center justify-between">
+                    <div class="flex space-x-2">
+                      <span class="text-xs px-2 py-1 bg-gray-100 dark:bg-gray-700 rounded">Minimal</span>
+                      <span class="text-xs px-2 py-1 bg-gray-100 dark:bg-gray-700 rounded">Dark</span>
+                    </div>
+                    <span class="text-ossph-blue dark:text-ossph-light group-hover:translate-x-1 transition-transform inline-flex items-center">
+                          View Project  <i class="fas fa-arrow-right ml-1 text-sm"></i>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+
+      </div>
+    </main>
+
+    <!-- CTA Section -->
+    <section class="py-20 gradient-bg relative overflow-hidden">
+      <!-- Decorative pattern -->
+      <div class="absolute inset-0 opacity-10">
+        <div class="absolute top-0 left-0 w-40 h-40 border-8 border-white rounded-full"></div>
+        <div class="absolute bottom-0 right-0 w-60 h-60 border-8 border-white rounded-full"></div>
+      </div>
+
+      <div class="container mx-auto px-6 text-center relative z-10">
+        <h2 class="text-4xl font-bold text-white mb-4">
+          Start Your Journey Today
+        </h2>
+        <p class="text-white/90 mb-10 max-w-2xl mx-auto text-lg">
+          
+Discover my projects, experience my coding skills, and explore the portfolio I've built from scratch.
+
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="https://github.com/OSSPhilippines/freefolio"
+             target="_blank"
+             class="bg-white text-ossph-blue px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition transform hover:scale-105 shadow-xl hover:shadow-2xl">
+            <i class="fab fa-github mr-2"></i>
+            View on GitHub
+          </a>        
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-ossph-dark dark:bg-gray-950 text-white py-12">
+      <div class="container mx-auto px-6">
+        <div class="grid md:grid-cols-3 gap-8">
+          <div>
+            <div class="flex items-center space-x-3 mb-4">
+              <div class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center">
+                <i class="fas fa-code text-ossph-light"></i>
+              </div>
+              <h3 class="text-xl font-bold"> GabaxeyEdTech</h3>
+            </div>
+            <p class="text-gray-300">
+              Showcasing my personal projects and web development portfolio.
+            </p>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+            <ul class="space-y-2 text-gray-300">
+                       
+              <li>
+                <a href="https://github.com/cabdisalangabaxey" class="hover:text-ossph-light transition">
+                  <i class="fas fa-link text-xs mr-2"></i>My GitHub
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/cabdisalangabaxey/portfolio" class="hover:text-ossph-light transition">
+                  <i class="fas fa-link text-xs mr-2"></i>Portfolio Repository
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/cabdisalangabaxey/portfolio/blob/main/LICENSE" class="hover:text-ossph-light transition">
+                  <i class="fas fa-link text-xs mr-2"></i>License
+                </a>
+              </li>
+              <li>
+                <a href="https://cabdisalangabaxey.com" class="hover:text-ossph-light transition">
+                  <i class="fas fa-link text-xs mr-2"></i>My Website
+                </a>
+              </li>
+           
+
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold mb-4">Connect With Us</h3>
+            <div class="flex space-x-4 mb-4">
+              <a href="https://github.com/OSSPhilippines" class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-ossph-light hover:text-ossph-dark transition">
+                <i class="fab fa-github text-xl"></i>
+              </a>
+              <a href="https://twitter.com/ossphilippines" class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-ossph-light hover:text-ossph-dark transition">
+                <i class="fab fa-twitter text-xl"></i>
+              </a>
+            </div>
+            <p class="text-sm text-gray-400">
+              Join our community and contribute!
+            </p>
+          </div>
+        </div>
+        <div class="border-t border-white/10 mt-8 pt-8 text-center text-gray-400">
+          <p class="flex items-center justify-center">
+            © 2024 OSSPH Freefolio. Made with <span class="text-red-500 mx-2">❤️</span> by the community.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      // Initialize AOS
+      AOS.init({
+        once: true,
+        delay: 0,
+        duration: 600
+      });
+
+      // Theme Toggle
+      const themeToggle = document.getElementById('theme-toggle');
+      const themeIcon = document.getElementById('theme-icon');
+
+      // Check for saved theme preference or default to light
+      const currentTheme = localStorage.getItem('theme') || 'light';
+      if (currentTheme === 'dark') {
+        document.documentElement.classList.add('dark');
+        themeIcon.classList.remove('fa-moon');
+        themeIcon.classList.add('fa-sun');
+      }
+
+      themeToggle.addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark');
+
+        if (document.documentElement.classList.contains('dark')) {
+          themeIcon.classList.remove('fa-moon');
+          themeIcon.classList.add('fa-sun');
+          localStorage.setItem('theme', 'dark');
+        } else {
+          themeIcon.classList.remove('fa-sun');
+          themeIcon.classList.add('fa-moon');
+          localStorage.setItem('theme', 'light');
+        }
+      });
+
+      // Update template count
+      const templateCards = document.querySelectorAll('.template-card');
+      document.getElementById('templateCount').textContent = templateCards.length + '+';
+    </script>
+  </body>
+</html>

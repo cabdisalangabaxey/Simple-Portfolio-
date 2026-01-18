@@ -1,0 +1,80 @@
+
+  .gradient-bg {
+      background: linear-gradient(135deg, #FFC857 0%, #1B2954 50%, #FFC857 100%);
+      background-size: 200% 200%;
+      animation: gradient 10s ease infinite;
+    }
+
+    .ossph-gradient {
+      background: linear-gradient(135deg, #1B2954, #FFC857);
+    }
+
+    .template-card {
+      transition: all 0.3s ease;
+    }
+
+    .template-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0, 96, 160, 0.15);
+    }
+
+    /* Dark mode logo fix */
+    .dark .logo-invert {
+      filter: none;
+    }
+
+    .logo-invert {
+      filter: brightness(0) saturate(100%) invert(32%) sepia(98%) saturate(938%) hue-rotate(166deg) brightness(95%) contrast(101%);
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #f1f1f1;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #1B2954;
+      border-radius: 5px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #1B2954;
+    }
+
+    .dark ::-webkit-scrollbar-track {
+      background: #FFC857;
+    }
+
+    .dark ::-webkit-scrollbar-thumb {
+      background: #1B2954;
+    }
+
+
+/* Header sticky without changing HTML */
+#main-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+/* Smooth animation on scroll */
+.header-scrolled {
+  animation: slideDown 0.35s ease-in-out;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+  
